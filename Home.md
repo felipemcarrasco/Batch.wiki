@@ -1,11 +1,11 @@
 # Batch Commands
 
-**ECHO**: Write on the screen.
+**ECHO** -> Write on the screen.
 
-**ECHO OFF**: Hides information and code executed by the system.
-ECHO ON: Displays information and code executed by the system.
-ECHO.: Skips a line.
-@ECHO: Makes the prompt hidden during every run.
+**ECHO OFF** -> Hides information and code executed by the system.
+ECHO ON -> Displays information and code executed by the system.
+ECHO. -> Skips a line.
+@ECHO -> Makes the prompt hidden during every run.
 SET: Create variable that can be referenced through %variable%.
 CLS: Clean the console.
 IF and ELSE: Conditional structures.
