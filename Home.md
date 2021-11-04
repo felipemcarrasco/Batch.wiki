@@ -1,8 +1,7 @@
-Welcome to the Batch wiki!
-
 # Batch Commands
 
-**ECHO**: Write on the screen
+**ECHO**: Write on the screen.
+
 **ECHO OFF**: Hides information and code executed by the system.
 ECHO ON: Displays information and code executed by the system.
 ECHO.: Skips a line.
